@@ -1,0 +1,13 @@
+# Local tooling, never published
+.githooks/
+
+# Plans and reading notes, kept on this computer only
+work/
+scripts/add-refs.py
+
+# Build output
+_book/
+_out/
+/.quarto/
+**/*.quarto_ipynb
+__pycache__/
