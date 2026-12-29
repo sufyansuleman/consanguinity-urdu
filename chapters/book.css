@@ -46,3 +46,8 @@ nav a { color:#00507d; }
 .ill p { margin:0 0 .6rem; }
 .urgent { background:#fdf1e8; border-inline-start:5px solid var(--changed); }
 .urgent ul { margin:0; padding-inline-start:1.6rem; }
+.say { border-inline-start-color:#6a3d9a; }
+.say h3 { color:#4b2a70; }
+.box ul, .plainlist { margin:0 0 1rem; padding-inline-start:1.6rem; }
+.case + .case { border-top:1px solid #d9e0e6; margin-top:1.4rem; padding-top:1rem; }
+main a { color:#00507d; white-space:nowrap; }
