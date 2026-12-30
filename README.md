@@ -1,13 +1,26 @@
 <div dir="rtl" lang="ur">
 
-# خاندان میں شادی اور موروثی بیماریاں
+# خاندانی اور موروثی بیماریاں
 
 یہ کتاب عام لوگوں کے لیے آسان اردو میں لکھی جا رہی ہے۔ اس میں بتایا جائے گا کہ رشتہ داروں میں شادی سے بچوں کی صحت پر کیا اثر پڑ سکتا ہے، اور کچھ بیماریاں ایک ہی خاندان میں بار بار کیوں آتی ہیں۔
 
-کتاب ابھی تیار ہو رہی ہے۔ مکمل ہونے پر یہ یہاں مفت پڑھی اور ڈاؤن لوڈ کی جا سکے گی۔
+بارہ ابواب کا پہلا مسودہ نیچے موجود ہے۔ اس میں ابھی تبدیلیاں ہوں گی۔ مکمل ہونے پر کتاب یہاں مفت پڑھی اور ڈاؤن لوڈ کی جا سکے گی۔
+
+## ابواب
+
+1. [ایک گھر کی کہانی](chapters/chapter-01.html)
+2. [بچہ ماں باپ سے کیا لیتا ہے؟](chapters/chapter-02.html)
+3. [چھپی ہوئی تبدیلی](chapters/chapter-03.html)
+4. [رشتہ دار ایک جیسے کیوں ہوتے ہیں؟](chapters/chapter-04.html)
+5. [خطرہ کتنا ہے؟](chapters/chapter-05.html)
+6. [بیماری بار بار کیوں آتی ہے؟](chapters/chapter-06.html)
+7. [کون سی بیماریاں؟](chapters/chapter-07.html)
+8. [شوگر، مرگی اور دوسری عام بیماریاں](chapters/chapter-08.html)
+9. [عام غلط فہمیاں](chapters/chapter-09.html)
+10. [شادی سے پہلے](chapters/chapter-10.html)
+11. [اگر شادی ہو چکی ہے](chapters/chapter-11.html)
+12. [سوال اور جواب](chapters/chapter-12.html)
 
 </div>
 
 ---
-
-A book in simple Urdu for the general public, on marriage between relatives and inherited diseases. In preparation. When it is ready, it will be free to read on a phone and to download as a PDF.
