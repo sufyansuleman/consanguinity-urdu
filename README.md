@@ -1,4 +1,4 @@
-<div dir="rtl" lang="ur">
+<div dir="rtl" lang="ur" markdown="1">
 
 # خاندانی اور موروثی بیماریاں
 
