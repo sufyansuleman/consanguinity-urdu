@@ -109,12 +109,15 @@ def document(front, chapters, numbers):
 <style>{heads}</style>
 </head>
 <body>
+<div class="picture"></div>
 <div class="cover">
-<h1>{e(front['title'])}</h1>
+{front['lettering']}
 <p class="subtitle">{e(front['subtitle'])}</p>
-<p class="author" dir="ltr">{e(front['author'])}</p>
-<p class="draft">{e(front['draft'])}</p>
+<p class="author">{e(front['name'])}</p>
+<p class="latin" dir="ltr">{e(front['author'])}</p>
+<p class="date">{e(front['date'])}</p>
 </div>
+<div class="about">{front['about']}</div>
 <div class="terms">{front['terms']}</div>
 <div class="contents">
 <h1>{e(front['contents'])}</h1>
@@ -161,12 +164,14 @@ def main():
         "title": index.select_one("h1.title").get_text(strip=True),
         "subtitle": index.select_one(".subtitle").get_text(strip=True),
         "author": "Sufyan Suleman",
-        "draft": index.select_one(".draft").get_text(strip=True),
+        "name": index.select_one(".quarto-title-meta-contents p").get_text(strip=True),
+        "date": index.select(".draft p")[-1].get_text(strip=True),
+        "lettering": (ROOT / "assets/cover/title.svg").read_text(encoding="utf-8"),
         "contents": "فہرست",
-        "terms": index.select_one(".terms"),
     }
-    front["terms"] = "".join(f"<{t.name}>{html.escape(t.get_text(' ', strip=True))}</{t.name}>"
-                             for t in front["terms"].find_all(["h2", "p"]))
+    for name, place in (("terms", ".terms"), ("about", ".about-cover")):
+        front[name] = "".join(f"<{t.name}>{html.escape(t.get_text(' ', strip=True))}</{t.name}>"
+                              for block in index.select(place) for t in block.find_all(["h2", "p"]))
     chapters = []
     for path in sorted((BOOK / "chapters").glob("chapter-*.html")):
         key = "c" + path.stem[-2:]
@@ -187,6 +192,7 @@ def main():
     with pymupdf.open(draft) as pdf:
         if chapter_pages(pdf, len(chapters)) != list(numbers.values()):
             sys.exit("build-pdf: page numbers in the contents did not settle")
+        pdf[0].insert_image(pdf[0].rect, filename=ROOT / "assets/cover/cover-a5.jpg", keep_proportion=False)
         pdf.set_toc([[1, title, numbers[key]] for key, title, _ in chapters])
         pdf.set_metadata({"title": front["title"], "author": front["author"], "creator": "", "producer": "",
                           "creationDate": "", "modDate": ""})

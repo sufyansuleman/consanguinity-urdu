@@ -29,13 +29,18 @@ h3 { font-size: 13.5pt; margin: 0; color: #00507d; }
 ul, ol { margin: 0 0 .6em; padding-inline-start: 1.6em; }
 li { break-inside: avoid; }
 
-.cover, .terms, .contents { page: front; padding-left: 6mm; padding-right: 6mm; }
+/* Empty page. build-pdf.py puts the cover picture on it, up to the very edges. */
+.picture { page: front; height: 100mm; }
+.cover, .about, .terms, .contents { page: front; padding-left: 6mm; padding-right: 6mm; }
 .terms { break-before: page; padding-top: 70mm; font-size: 11pt; }
-.cover { text-align: center; padding-top: 28mm; }
-.cover h1 { font-size: 24pt; }
-.cover .subtitle { font-size: 15pt; }
-.cover .author { margin-top: 24mm; font-size: 13pt; }
-.cover .draft { color: #5d676e; font-size: 11pt; }
+.cover { break-before: page; text-align: center; padding-top: 36mm; color: #1d2b4a; }
+.cover svg { display: block; width: 84mm; margin: 0 auto; }
+.cover .subtitle { font-size: 16pt; margin: 2mm 0 0; }
+.cover .author { margin: 48mm 0 0; font-size: 17pt; font-weight: 700; line-height: 2; }
+.cover .latin, .cover .date { color: #5d676e; font-size: 11pt; line-height: 1.9; margin: 0; }
+.about { break-before: page; padding-top: 1mm; font-size: 11.5pt; }
+.about h2:first-child { margin-top: 0; }
+.about p { text-wrap: pretty; }
 .contents { break-before: page; }
 .contents ol { list-style: none; padding: 0; }
 .contents li { border-bottom: 1px solid #d8dfe4; }

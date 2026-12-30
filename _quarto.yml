@@ -8,14 +8,15 @@ project:
   resources:
     - assets/fonts/*.woff2
     - assets/fonts/OFL*.txt
+    - assets/cover/*.webp
 
 lang: ur
 dir: rtl
 
 book:
-  title: "رشتہ داروں میں شادی اور بچوں کی صحت"
-  subtitle: "جینیاتی بیماریاں، آسان اردو میں"
-  author: "Sufyan Suleman"
+  title: "نسل در نسل"
+  subtitle: "جینیاتی بیماریاں کس طرح منتقل ہوتی ہیں"
+  author: "سفیان سلیمان"
   search: true
   sidebar:
     style: docked
