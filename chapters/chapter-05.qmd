@@ -14,21 +14,25 @@ title: "باب 5۔ کزنوں کے بچوں میں بیماری کا خطرہ ک
 
 ## پہلے سب بچوں کی بات
 
-کچھ بچے کسی سخت پیدائشی مسئلے کے ساتھ پیدا ہوتے ہیں۔ جیسے مڑا ہوا پاؤں، کٹا ہوا ہونٹ یا دل کا مسئلہ۔ یہ ہر ملک میں ہوتا ہے۔ یہ ان گھروں میں بھی ہوتا ہے جہاں ماں باپ رشتہ دار نہیں ہوتے۔
+کچھ بچے کسی شدید پیدائشی مسئلے کے ساتھ پیدا ہوتے ہیں۔ جیسے مڑا ہوا پاؤں، کٹا ہوا ہونٹ یا دل کا مسئلہ۔ یہ ہر ملک میں ہوتا ہے۔ یہ ان گھروں میں بھی ہوتا ہے جہاں ماں باپ رشتہ دار نہیں ہوتے۔
 
-ہر 100 بچوں میں سے تقریباً 3 سے 4 بچوں کو ایسا مسئلہ ہوتا ہے۔⁠^1^
+ہر 100 بچوں میں سے تقریباً 3 سے 4 بچوں کو ایسا مسئلہ ہوتا ہے⁠^1^۔
 
 ## سگے کزنوں کے بچوں میں کتنا فرق ہے؟
 
-جب ماں باپ سگے کزن ہوں تو ہر 100 بچوں میں تقریباً 2 سے 3 بچے اور بڑھ جاتے ہیں۔⁠^1^ یعنی 3 سے 4 کی جگہ تقریباً 5 سے 7 بچے۔
+پہلے وہ ماں باپ دیکھیں جو آپس میں رشتہ دار نہیں۔ ان کے ہر 100 بچوں میں سے تقریباً 3 سے 4 کو شدید پیدائشی مسئلہ ہوتا ہے۔
+
+اب وہ ماں باپ دیکھیں جو سگے کزن ہیں۔ ان کے ہر 100 بچوں میں سے تقریباً 5 سے 7 کو ایسا مسئلہ ہوتا ہے⁠^1^۔
+
+یعنی دونوں میں ہر 100 بچوں پر تقریباً 2 سے 3 بچوں کا فرق ہے۔ نیچے کی تصویر میں یہی فرق دکھایا گیا ہے۔
 
 ```{=html}
-<figure>
+<figure class="compare">
   <p class="step"><strong>ماں باپ رشتہ دار نہیں</strong><br>100 میں سے 3 سے 4 بچے</p>
   <svg class="tree" viewBox="0 0 360 96" role="img" aria-label="100 بچوں میں سے 3 سے 4 رنگین"><circle cx="346.0" cy="12" r="6.6" fill="#6a3d9a" stroke="#6a3d9a"/><circle cx="328.7" cy="12" r="6.6" fill="#6a3d9a" stroke="#6a3d9a"/><circle cx="311.4" cy="12" r="6.6" fill="#6a3d9a" stroke="#6a3d9a"/><circle cx="294.1" cy="12" r="6.6" fill="url(#stripe)" stroke="#6a3d9a"/><circle cx="276.8" cy="12" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="259.5" cy="12" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="242.2" cy="12" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="224.9" cy="12" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="207.6" cy="12" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="190.3" cy="12" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="173.0" cy="12" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="155.7" cy="12" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="138.4" cy="12" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="121.1" cy="12" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="103.8" cy="12" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="86.5" cy="12" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="69.2" cy="12" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="51.9" cy="12" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="34.6" cy="12" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="17.3" cy="12" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="346.0" cy="30" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="328.7" cy="30" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="311.4" cy="30" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="294.1" cy="30" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="276.8" cy="30" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="259.5" cy="30" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="242.2" cy="30" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="224.9" cy="30" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="207.6" cy="30" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="190.3" cy="30" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="173.0" cy="30" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="155.7" cy="30" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="138.4" cy="30" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="121.1" cy="30" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="103.8" cy="30" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="86.5" cy="30" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="69.2" cy="30" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="51.9" cy="30" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="34.6" cy="30" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="17.3" cy="30" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="346.0" cy="48" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="328.7" cy="48" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="311.4" cy="48" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="294.1" cy="48" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="276.8" cy="48" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="259.5" cy="48" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="242.2" cy="48" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="224.9" cy="48" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="207.6" cy="48" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="190.3" cy="48" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="173.0" cy="48" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="155.7" cy="48" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="138.4" cy="48" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="121.1" cy="48" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="103.8" cy="48" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="86.5" cy="48" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="69.2" cy="48" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="51.9" cy="48" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="34.6" cy="48" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="17.3" cy="48" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="346.0" cy="66" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="328.7" cy="66" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="311.4" cy="66" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="294.1" cy="66" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="276.8" cy="66" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="259.5" cy="66" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="242.2" cy="66" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="224.9" cy="66" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="207.6" cy="66" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="190.3" cy="66" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="173.0" cy="66" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="155.7" cy="66" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="138.4" cy="66" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="121.1" cy="66" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="103.8" cy="66" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="86.5" cy="66" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="69.2" cy="66" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="51.9" cy="66" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="34.6" cy="66" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="17.3" cy="66" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="346.0" cy="84" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="328.7" cy="84" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="311.4" cy="84" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="294.1" cy="84" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="276.8" cy="84" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="259.5" cy="84" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="242.2" cy="84" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="224.9" cy="84" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="207.6" cy="84" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="190.3" cy="84" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="173.0" cy="84" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="155.7" cy="84" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="138.4" cy="84" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="121.1" cy="84" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="103.8" cy="84" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="86.5" cy="84" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="69.2" cy="84" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="51.9" cy="84" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="34.6" cy="84" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="17.3" cy="84" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/></svg>
   <p class="step"><strong>ماں باپ سگے کزن</strong><br>100 میں سے 5 سے 7 بچے</p>
   <svg class="tree" viewBox="0 0 360 96" role="img" aria-label="100 بچوں میں سے 5 سے 7 رنگین"><circle cx="346.0" cy="12" r="6.6" fill="#6a3d9a" stroke="#6a3d9a"/><circle cx="328.7" cy="12" r="6.6" fill="#6a3d9a" stroke="#6a3d9a"/><circle cx="311.4" cy="12" r="6.6" fill="#6a3d9a" stroke="#6a3d9a"/><circle cx="294.1" cy="12" r="6.6" fill="#6a3d9a" stroke="#6a3d9a"/><circle cx="276.8" cy="12" r="6.6" fill="#6a3d9a" stroke="#6a3d9a"/><circle cx="259.5" cy="12" r="6.6" fill="url(#stripe)" stroke="#6a3d9a"/><circle cx="242.2" cy="12" r="6.6" fill="url(#stripe)" stroke="#6a3d9a"/><circle cx="224.9" cy="12" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="207.6" cy="12" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="190.3" cy="12" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="173.0" cy="12" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="155.7" cy="12" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="138.4" cy="12" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="121.1" cy="12" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="103.8" cy="12" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="86.5" cy="12" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="69.2" cy="12" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="51.9" cy="12" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="34.6" cy="12" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="17.3" cy="12" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="346.0" cy="30" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="328.7" cy="30" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="311.4" cy="30" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="294.1" cy="30" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="276.8" cy="30" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="259.5" cy="30" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="242.2" cy="30" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="224.9" cy="30" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="207.6" cy="30" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="190.3" cy="30" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="173.0" cy="30" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="155.7" cy="30" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="138.4" cy="30" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="121.1" cy="30" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="103.8" cy="30" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="86.5" cy="30" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="69.2" cy="30" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="51.9" cy="30" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="34.6" cy="30" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="17.3" cy="30" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="346.0" cy="48" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="328.7" cy="48" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="311.4" cy="48" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="294.1" cy="48" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="276.8" cy="48" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="259.5" cy="48" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="242.2" cy="48" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="224.9" cy="48" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="207.6" cy="48" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="190.3" cy="48" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="173.0" cy="48" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="155.7" cy="48" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="138.4" cy="48" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="121.1" cy="48" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="103.8" cy="48" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="86.5" cy="48" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="69.2" cy="48" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="51.9" cy="48" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="34.6" cy="48" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="17.3" cy="48" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="346.0" cy="66" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="328.7" cy="66" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="311.4" cy="66" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="294.1" cy="66" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="276.8" cy="66" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="259.5" cy="66" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="242.2" cy="66" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="224.9" cy="66" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="207.6" cy="66" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="190.3" cy="66" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="173.0" cy="66" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="155.7" cy="66" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="138.4" cy="66" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="121.1" cy="66" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="103.8" cy="66" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="86.5" cy="66" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="69.2" cy="66" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="51.9" cy="66" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="34.6" cy="66" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="17.3" cy="66" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="346.0" cy="84" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="328.7" cy="84" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="311.4" cy="84" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="294.1" cy="84" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="276.8" cy="84" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="259.5" cy="84" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="242.2" cy="84" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="224.9" cy="84" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="207.6" cy="84" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="190.3" cy="84" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="173.0" cy="84" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="155.7" cy="84" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="138.4" cy="84" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="121.1" cy="84" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="103.8" cy="84" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="86.5" cy="84" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="69.2" cy="84" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="51.9" cy="84" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="34.6" cy="84" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/><circle cx="17.3" cy="84" r="6.6" fill="#e9edf0" stroke="#b3bcc3"/></svg>
-  <figcaption>ہر گول نشان ایک بچہ ہے۔ جامنی نشان وہ بچے ہیں جنہیں سخت پیدائشی مسئلہ ہوتا ہے۔ دھاری والے نشان بتاتے ہیں کہ گنتی بالکل پکی نہیں، تھوڑی کم یا زیادہ ہو سکتی ہے۔</figcaption>
+  <figcaption>ہر گول نشان ایک بچہ ہے۔ جامنی نشان وہ بچے ہیں جنہیں شدید پیدائشی مسئلہ ہوتا ہے۔ دھاری والے نشان بتاتے ہیں کہ گنتی بالکل پکی نہیں، تھوڑی کم یا زیادہ ہو سکتی ہے۔</figcaption>
 </figure>
 ```
 
@@ -44,12 +48,12 @@ title: "باب 5۔ کزنوں کے بچوں میں بیماری کا خطرہ ک
 
 یہ اس باب کی سب سے ضروری بات ہے۔ اوپر کی گنتی بہت سے گھروں کو ملا کر نکالی گئی ہے۔ کسی ایک گھر کا خطرہ اس سے کم بھی ہو سکتا ہے اور بہت زیادہ بھی۔
 
-زیادہ تر کزن میاں بیوی میں کوئی ایک ہی سخت تبدیلی نہیں چھپی ہوتی۔ ان کے بچوں کو ایسی بیماری ہونے کا امکان بہت کم ہوتا ہے۔ مگر کچھ گھروں میں ماں اور باپ دونوں میں ایک ہی تبدیلی چھپی ہوتی ہے۔ وہاں ہر حمل میں چار میں سے ایک امکان ہوتا ہے، جیسا ہم نے باب 3 میں دیکھا۔
+زیادہ تر کزن میاں بیوی کے جینز میں کوئی ایسی خطرناک تبدیلی نہیں ہوتی جو دونوں میں ایک جیسی ہو۔ ان کے بچوں کو ایسی بیماری ہونے کا امکان بہت کم ہوتا ہے۔ مگر کچھ گھروں میں ماں اور باپ دونوں میں ایک ہی تبدیلی موجود ہوتی ہے۔ وہاں ہر حمل میں چار میں سے ایک امکان ہوتا ہے، جیسا ہم نے باب 3 میں دیکھا۔
 
 ```{=html}
 <figure>
-  <svg class="tree" viewBox="0 0 360 66" role="img" aria-label="کئی گھر، جن میں سے ایک میں ماں باپ دونوں میں ایک ہی تبدیلی چھپی ہے"><path d="M6 30l16-16 16 16v26h-32z" fill="#e9edf0" stroke="#55606a" stroke-width="1.5"/><path d="M45 30l16-16 16 16v26h-32z" fill="#e9edf0" stroke="#55606a" stroke-width="1.5"/><path d="M84 30l16-16 16 16v26h-32z" fill="#e9edf0" stroke="#55606a" stroke-width="1.5"/><path d="M123 30l16-16 16 16v26h-32z" fill="#e9edf0" stroke="#55606a" stroke-width="1.5"/><path d="M162 30l16-16 16 16v26h-32z" fill="#e9edf0" stroke="#55606a" stroke-width="1.5"/><path d="M201 30l16-16 16 16v26h-32z" fill="#e9edf0" stroke="#55606a" stroke-width="1.5"/><path d="M240 30l16-16 16 16v26h-32z" fill="#D55E00" stroke="#55606a" stroke-width="1.5"/><circle cx="256" cy="40" r="5" fill="#fff"/><path d="M279 30l16-16 16 16v26h-32z" fill="#e9edf0" stroke="#55606a" stroke-width="1.5"/><path d="M318 30l16-16 16 16v26h-32z" fill="#e9edf0" stroke="#55606a" stroke-width="1.5"/></svg>
-  <figcaption>سب گھر باہر سے ایک جیسے لگتے ہیں۔ نارنجی گھر میں ماں اور باپ دونوں میں ایک ہی تبدیلی چھپی ہے۔ یہ تصویر صرف سمجھانے کے لیے ہے، گنتی نہیں۔</figcaption>
+  <svg class="tree" viewBox="0 0 360 66" role="img" aria-label="کئی گھر، جن میں سے ایک میں ماں باپ دونوں میں ایک ہی تبدیلی موجود ہے"><path d="M6 30l16-16 16 16v26h-32z" fill="#e9edf0" stroke="#55606a" stroke-width="1.5"/><path d="M45 30l16-16 16 16v26h-32z" fill="#e9edf0" stroke="#55606a" stroke-width="1.5"/><path d="M84 30l16-16 16 16v26h-32z" fill="#e9edf0" stroke="#55606a" stroke-width="1.5"/><path d="M123 30l16-16 16 16v26h-32z" fill="#e9edf0" stroke="#55606a" stroke-width="1.5"/><path d="M162 30l16-16 16 16v26h-32z" fill="#e9edf0" stroke="#55606a" stroke-width="1.5"/><path d="M201 30l16-16 16 16v26h-32z" fill="#e9edf0" stroke="#55606a" stroke-width="1.5"/><path d="M240 30l16-16 16 16v26h-32z" fill="#D55E00" stroke="#55606a" stroke-width="1.5"/><circle cx="256" cy="40" r="5" fill="#fff"/><path d="M279 30l16-16 16 16v26h-32z" fill="#e9edf0" stroke="#55606a" stroke-width="1.5"/><path d="M318 30l16-16 16 16v26h-32z" fill="#e9edf0" stroke="#55606a" stroke-width="1.5"/></svg>
+  <figcaption>سب گھر باہر سے ایک جیسے لگتے ہیں۔ نارنجی گھر میں ماں اور باپ دونوں میں ایک ہی تبدیلی موجود ہے۔ یہ تصویر صرف سمجھانے کے لیے ہے، گنتی نہیں۔</figcaption>
 </figure>
 ```
 
@@ -58,20 +62,20 @@ title: "باب 5۔ کزنوں کے بچوں میں بیماری کا خطرہ ک
 ::: {.box}
 ## تحقیق کیا کہتی ہے؟
 
-اوپر کی گنتی دوسرے ملکوں کی تحقیق سے لی گئی ہے۔ پاکستان میں آج کل کی ایسی کوئی بڑی گنتی ہمیں نہیں ملی۔ جو تحقیق پاکستانی خاندانوں پر ہوئی، وہ یہ ہے۔
+اوپر کی گنتی دوسرے ملکوں کی تحقیق سے لی گئی ہے۔ پاکستان میں آج کل کی ایسی کوئی بڑی تحقیق ہمیں نہیں ملی۔ جو تحقیق پاکستانی خاندانوں پر ہوئی، وہ یہ ہے۔
 
-**انگلینڈ کا شہر بریڈفورڈ۔** یہاں 11,396 بچوں کو دیکھا گیا۔ ان میں سے 5,127 کے خاندان پاکستان سے تھے۔ جن کے ماں باپ آپس میں رشتہ دار تھے، ان میں پیدائشی مسئلے کا خطرہ تقریباً دگنا نکلا۔⁠^2^
+**انگلینڈ کا شہر بریڈفورڈ۔** یہاں 11,396 بچوں کو دیکھا گیا۔ ان میں سے 5,127 کے خاندان پاکستان سے تھے۔ جن کے ماں باپ آپس میں رشتہ دار تھے، ان میں پیدائشی مسئلے کا خطرہ تقریباً دگنا نکلا⁠^2^۔
 
-**پنجاب کے 11 شہر، تقریباً 40 سال پہلے۔** جن کے ماں باپ رشتہ دار نہیں تھے، ان میں ہر 100 میں سے 10 بچے چھوٹی عمر میں فوت ہوئے۔ سگے کزنوں کے بچوں میں 15 سے 16 فوت ہوئے۔⁠^3^ یہ پرانی گنتی ہے، اور اس میں غربت کا فرق الگ نہیں کیا گیا۔
+**پنجاب کے 11 شہر، تقریباً 40 سال پہلے۔** جن کے ماں باپ رشتہ دار نہیں تھے، ان میں ہر 100 میں سے 10 بچے چھوٹی عمر میں فوت ہوئے۔ سگے کزنوں کے بچوں میں 15 سے 16 فوت ہوئے⁠^3^۔ یہ پرانی تحقیق ہے، اور اس میں غربت کا فرق الگ نہیں کیا گیا۔
 
-**رحیم یار خان، 2010 اور 2011۔** ہر 100 بچوں میں سے پہلے سال میں فوت ہونے والے بچے رشتہ داروں میں تقریباً 6 تھے اور دوسروں میں 5۔⁠^4^ یہ فرق اتنا چھوٹا ہے کہ محض اتفاق بھی ہو سکتا ہے۔
+**رحیم یار خان، 2010 اور 2011۔** ہر 100 بچوں میں سے پہلے سال میں فوت ہونے والے بچے رشتہ داروں میں تقریباً 6 تھے اور دوسروں میں 5⁠^4^۔ یہ فرق اتنا چھوٹا ہے کہ محض اتفاق بھی ہو سکتا ہے۔
 :::
 
 یعنی ہر تحقیق ایک جیسی بات نہیں کہتی۔ بڑی تحقیقوں میں خطرہ زیادہ نکلا ہے۔ مگر کتنا زیادہ، یہ جگہ، زمانے اور گھر کے حالات سے بدل جاتا ہے۔
 
 ## چھوٹے مسئلے جن پر دھیان نہیں جاتا
 
-اوپر کی گنتی سخت مسئلوں کی تھی۔ مگر ہر مسئلہ سخت نہیں ہوتا۔ کچھ مسئلے چھوٹے ہوتے ہیں اور آہستہ آہستہ سامنے آتے ہیں۔ گھر والے انہیں دیکھتے ہیں، مگر بیماری نہیں سمجھتے۔
+اوپر کی گنتی شدید مسئلوں کی تھی۔ مگر ہر مسئلہ شدید نہیں ہوتا۔ کچھ مسئلے چھوٹے ہوتے ہیں اور آہستہ آہستہ سامنے آتے ہیں۔ گھر والے انہیں دیکھتے ہیں، مگر بیماری نہیں سمجھتے۔
 
 ```{=html}
 <figure>
@@ -86,47 +90,47 @@ title: "باب 5۔ کزنوں کے بچوں میں بیماری کا خطرہ ک
 </figure>
 ```
 
-ہر بار ایسا نہیں ہوتا۔ کئی بچے دیر سے بولتے ہیں اور بالکل ٹھیک ہوتے ہیں۔ مگر ڈاکٹر کو دکھا لینا اچھا ہے، کیونکہ وقت پر پتا چلے تو بہت کچھ ہو سکتا ہے۔ جس بچے کو کم سنائی دیتا ہو، اسے جلد مدد ملے تو وہ اکثر اچھی طرح بولنا سیکھ لیتا ہے۔⁠^5^
+ہر بار ایسا نہیں ہوتا۔ کئی بچے دیر سے بولتے ہیں اور بالکل ٹھیک ہوتے ہیں۔ مگر ڈاکٹر کو دکھا لینا اچھا ہے، کیونکہ وقت پر پتا چلے تو بہت کچھ ہو سکتا ہے۔ جس بچے کو کم سنائی دیتا ہو، اسے جلد مدد ملے تو وہ اکثر اچھی طرح بولنا سیکھ لیتا ہے⁠^5^۔
 
 یہ مسئلے ان بچوں میں بھی ہوتے ہیں جن کے ماں باپ رشتہ دار نہیں۔ ان کی وجہیں بھی بہت سی ہیں۔ مثلاً خون کی کمی اکثر جسم میں فولاد کم ہونے سے ہوتی ہے۔ تو کیا رشتے کا بھی کوئی حصہ ہے؟ کچھ مسئلوں میں تھوڑا سا حصہ نظر آیا ہے۔
 
-بریڈفورڈ میں بچوں کو 10 سال کی عمر تک دیکھا گیا۔ جن کے ماں باپ رشتہ دار نہیں تھے، فرض کریں وہ 10 بار ڈاکٹر کے پاس گئے۔ اتنے ہی عرصے میں سگے کزنوں کے بچے تقریباً 14 بار گئے۔ سگے کزنوں کے ہر 100 بچوں میں سے تقریباً 11 کو بولنے میں مشکل تھی۔ دوسرے بچوں میں یہ تقریباً 7 کو تھی۔⁠^6^
+بریڈفورڈ میں بچوں کو 10 سال کی عمر تک دیکھا گیا۔ جن کے ماں باپ رشتہ دار نہیں تھے، فرض کریں وہ 10 بار ڈاکٹر کے پاس گئے۔ اتنے ہی عرصے میں سگے کزنوں کے بچے تقریباً 14 بار گئے۔ سگے کزنوں کے ہر 100 بچوں میں سے تقریباً 11 کو بولنے میں مشکل تھی۔ دوسرے بچوں میں یہ تقریباً 7 کو تھی⁠^6^۔
 
-کچھ فرق اتنے چھوٹے ہیں کہ کسی کو نظر نہیں آتے۔ ایک بہت بڑی تحقیق کے حساب سے سگے کزنوں کے بچوں کا قد اوسط میں تقریباً ایک سینٹی میٹر کم ہوتا ہے۔⁠^7^
+کچھ فرق اتنے چھوٹے ہیں کہ کسی کو نظر نہیں آتے۔ ایک بہت بڑی تحقیق کے حساب سے سگے کزنوں کے بچوں کا قد اوسط میں تقریباً ایک سینٹی میٹر کم ہوتا ہے⁠^7^۔
 
 ## جو مسئلے عمر کے ساتھ آتے ہیں
 
-کچھ مسئلے پیدائش کے وقت نظر نہیں آتے۔ آنکھ کی ایک جینیاتی بیماری ہے۔ اس میں پہلے رات کو کم دکھائی دیتا ہے۔ یہ اکثر بچپن میں شروع ہوتی ہے، مگر نظر پر زیادہ اثر جوانی میں آتا ہے۔⁠^5^
+کچھ مسئلے پیدائش کے وقت نظر نہیں آتے۔ آنکھ کی ایک جینیاتی بیماری ہے۔ اس میں پہلے رات کو کم دکھائی دیتا ہے۔ یہ اکثر بچپن میں شروع ہوتی ہے، مگر نظر پر زیادہ اثر جوانی میں آتا ہے⁠^5^۔
 
-بڑی عمر کی شوگر بھی کئی سال خاموش رہ سکتی ہے۔ آدمی خود کو ٹھیک سمجھتا ہے۔ علاج نہ ہو تو یہ آنکھوں، گردوں اور دل کی بیماری تک لے جا سکتی ہے۔⁠^5^ یعنی جس مسئلے پر دھیان نہ دیا جائے، وہ بڑا بن سکتا ہے۔
+بڑی عمر کی شوگر بھی کئی سال خاموش رہ سکتی ہے۔ آدمی خود کو ٹھیک سمجھتا ہے۔ علاج نہ ہو تو یہ آنکھوں، گردوں اور دل کی بیماری تک لے جا سکتی ہے⁠^5^۔ یعنی جس مسئلے پر دھیان نہ دیا جائے، وہ بڑا بن سکتا ہے۔
 
-کیا شوگر کا رشتے سے تعلق ہے؟ برطانیہ کے پاکستانی لوگوں میں کچھ تعلق نظر آیا۔ وہاں اندازہ ہے کہ شوگر کے 10 میں سے تقریباً 1 مریض میں اس کا حصہ تھا۔⁠^8^ پاکستان کی ایک بڑی تحقیق میں ایسے لوگوں میں شوگر زیادہ نہیں نکلی۔⁠^9^ اس لیے یہ بات ابھی پکی نہیں۔ شوگر کی باقی وجہیں باب 8 میں آئیں گی۔
+کیا شوگر کا رشتے سے تعلق ہے؟ برطانیہ کے پاکستانی لوگوں میں کچھ تعلق نظر آیا۔ وہاں اندازہ ہے کہ شوگر کے 10 میں سے تقریباً 1 مریض میں اس کا حصہ تھا⁠^8^۔ پاکستان کی ایک بڑی تحقیق میں ایسے لوگوں میں شوگر زیادہ نہیں نکلی⁠^9^۔ اس لیے یہ بات ابھی پکی نہیں۔ شوگر کی باقی وجہیں باب 8 میں آئیں گی۔
 
 چھوٹے مسئلوں کی پوری گنتی ہمیں کسی تحقیق میں نہیں ملی۔ اس لیے ہم یہ نہیں بتا سکتے کہ 100 میں سے کتنے لوگوں کو یہ ہوتے ہیں۔ مگر ان میں سے بہت سے سنبھالے جا سکتے ہیں، اگر وقت پر دھیان دیا جائے۔
 
 ## صرف رشتہ ہی سب کچھ نہیں
 
-بچے کی صحت اور باتوں سے بھی جڑی ہے۔ دنیا کے مختلف ملکوں کو دیکھیں تو بچوں کی زندگی پر سب سے زیادہ اثر دو چیزوں کا ہوتا ہے۔ ایک غربت، اور دوسری یہ کہ علاج ملتا ہے یا نہیں۔⁠^6^ اس لیے ہر بیماری کو رشتے سے جوڑ دینا بھی ٹھیک نہیں۔
+بچے کی صحت اور باتوں سے بھی جڑی ہے۔ دنیا کے مختلف ملکوں کو دیکھیں تو بچوں کی زندگی پر سب سے زیادہ اثر دو چیزوں کا ہوتا ہے۔ ایک غربت، اور دوسری یہ کہ علاج ملتا ہے یا نہیں⁠^6^۔ اس لیے ہر بیماری کو رشتے سے جوڑ دینا بھی ٹھیک نہیں۔
 
 ## اب ان دو رشتہ داروں کی بات
 
 ایک نے کہا تھا کہ کزنوں کے بچے بیمار ہی ہوتے ہیں۔ یہ درست نہیں۔ زیادہ تر بچے صحت مند ہوتے ہیں۔
 
-دوسرے نے کہا تھا کہ ہمارے ہاں کسی کو کچھ نہیں ہوا۔ ہو سکتا ہے کہ یہ سچ ہو۔ مگر اس کا مطلب یہ نہیں کہ خطرہ ہے ہی نہیں۔ تبدیلی کئی نسلوں تک چھپی رہ سکتی ہے۔
+دوسرے نے کہا تھا کہ ہمارے ہاں کسی کو کچھ نہیں ہوا۔ ہو سکتا ہے کہ یہ سچ ہو۔ مگر اس کا مطلب یہ نہیں کہ خطرہ ہے ہی نہیں۔ تبدیلی کئی نسلوں تک خاندان میں موجود رہ سکتی ہے اور کسی میں بیماری ظاہر نہیں ہوتی۔
 
 لیکن یہی خاندان اگر نسل در نسل آپس میں شادیاں کرتا رہے تو کیا ہوتا ہے؟ یہ ہم اگلے باب میں دیکھیں گے۔
 
 ::: {.remember}
 ## یاد رکھیں
 
-1. سخت پیدائشی مسئلہ عام طور پر 100 میں سے 3 سے 4 بچوں کو ہوتا ہے۔ ماں باپ سگے کزن ہوں تو تقریباً 5 سے 7 کو۔
+1. شدید پیدائشی مسئلہ عام طور پر 100 میں سے 3 سے 4 بچوں کو ہوتا ہے۔ ماں باپ سگے کزن ہوں تو تقریباً 5 سے 7 کو۔
 2. دونوں صورتوں میں زیادہ تر بچے صحت مند ہوتے ہیں۔
 3. جس خاندان میں جینیاتی بیماری پہلے سے ہو، اس کا خطرہ عام گنتی سے زیادہ ہو سکتا ہے۔ ایسے میں ڈاکٹر سے بات کریں۔
 4. چھوٹے مسئلے پر بھی دھیان دیں۔ بچہ دیر سے بولے، کم سنے یا رات کو ٹھوکر کھائے تو ڈاکٹر کو دکھائیں۔
 :::
 
 ::: {.sources}
-**یہ باتیں کہاں سے لی گئیں؟**
+**حوالہ جات**
 
 ::: {dir="ltr"}
 1\. Bennett RL, et al. Genetic counseling and screening of consanguineous couples and their offspring: recommendations of the National Society of Genetic Counselors. *Journal of Genetic Counseling* 2002;11:97–119. doi:10.1023/a:1014593404915. The figures 5 to 7 and 93 to 95 are calculated from its numbers.

@@ -10,14 +10,14 @@
 
 @page {
   size: A5;
-  margin: 14mm 14mm 15mm;
+  margin: 14mm 8mm 15mm; /* 6mm more on each side is inside the page area, see .chapter */
   @bottom-center { content: counter(page); font: 9pt "Book Nastaliq"; color: #5d676e; }
 }
 @page front { @bottom-center { content: none; } }
 
 * { box-sizing: border-box; }
 html, body { margin: 0; padding: 0; }
-body { width: 120mm; color: #22282d; background: #fff; font-family: "Book Nastaliq"; font-size: 12pt; line-height: 2.3;
+body { width: 132mm; color: #22282d; background: #fff; font-family: "Book Nastaliq"; font-size: 12pt; line-height: 2.3;
        orphans: 2; widows: 2; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 p { margin: 0 0 .6em; }
 a { color: #00507d; text-decoration: none; white-space: nowrap; }
@@ -29,7 +29,7 @@ h3 { font-size: 13.5pt; margin: 0; color: #00507d; }
 ul, ol { margin: 0 0 .6em; padding-inline-start: 1.6em; }
 li { break-inside: avoid; }
 
-.cover, .terms, .contents { page: front; }
+.cover, .terms, .contents { page: front; padding-left: 6mm; padding-right: 6mm; }
 .terms { break-before: page; padding-top: 70mm; font-size: 11pt; }
 .cover { text-align: center; padding-top: 28mm; }
 .cover h1 { font-size: 24pt; }
@@ -41,7 +41,7 @@ li { break-inside: avoid; }
 .contents li { border-bottom: 1px solid #d8dfe4; }
 .contents a { display: flex; justify-content: space-between; align-items: center; gap: 4mm; color: #22282d; white-space: normal; font-size: 11.5pt; }
 /* Tall Nastaliq letters reach above and below their line. This room on every page keeps them on it. */
-.chapter { break-before: page; padding: 3mm 0; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.chapter { break-before: page; padding: 3mm 6mm; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
 
 figure { margin: .9em 0; padding: .7em; border: 1px solid #d8dfe4; border-radius: 8px; }
 figure svg { max-width: 100%; }
@@ -94,3 +94,9 @@ figcaption { break-before: avoid; }
 .sources [dir=ltr] { direction: ltr; text-align: left; font-size: 8.2pt; line-height: 1.7; margin: 0 0 .35em; overflow-wrap: anywhere; break-inside: avoid; }
 .sources [dir=ltr] p { margin: 0; }
 .sources a { white-space: normal; }
+/* Two groups of 100 children: kept on one page, so they can be compared. */
+.whole { break-inside: avoid !important; }
+.compare { break-inside: avoid !important; padding: .3em .7em; }
+.compare .step { line-height: 1.85; margin: 0; }
+.compare svg { display: block; width: 82%; margin: 0 auto .2em; }
+.compare figcaption { font-size: 10pt; line-height: 1.95; }
