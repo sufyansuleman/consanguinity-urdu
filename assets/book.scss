@@ -1,0 +1,105 @@
+/*-- scss:defaults --*/
+$ink: #22282d;
+$paper: #fffdf8;
+$plain: #0072B2;
+$changed: #D55E00;
+$soft: #eef4f8;
+$line: #d8dfe4;
+$head: #00507d;
+
+$body-bg: $paper;
+$body-color: $ink;
+$link-color: $head;
+$primary: $head;
+$font-family-sans-serif: "Book Nastaliq", serif;
+$font-family-monospace: "Book Nastaliq", monospace;
+$font-size-root: 16px;
+$line-height-base: 2.05;
+$headings-line-height: 2.1;
+
+/*-- scss:rules --*/
+body { font-family: $font-family-sans-serif; text-align: start; }
+main { font-size: 1.45rem; line-height: 2.25; }
+main p { margin: 0 0 1rem; }
+h1, h1.title { font-size: 2.2rem; line-height: 2.1; text-wrap: balance; margin: 0 0 .5rem; }
+.subtitle { font-size: 1.5rem; line-height: 2.1; }
+.quarto-title-meta, .quarto-title-block .author { font-size: 1.1rem; }
+main h2 { font-size: 1.85rem; line-height: 2.1; margin: 2.2rem 0 .3rem; color: $head; border: 0; }
+main h3 { font-size: 1.6rem; line-height: 2.1; margin: 0; color: $head; }
+main a:not(.btn) { color: $head; }
+main p a:not(.btn), .signs a { white-space: nowrap; }
+.quarto-section-identifier, .anchorjs-link { font-family: $font-family-sans-serif; }
+
+figure { margin: 1.6rem 0; padding: 1rem; background: #fff; border: 1px solid $line; border-radius: 12px; }
+figcaption { font-size: 1.3rem; margin-top: .4rem; }
+.row > div { padding: 0; }
+.row { display: grid; gap: .8rem; text-align: center; margin: 0; }
+.row > * { width: auto; max-width: 100%; margin: 0; }
+.three { grid-template-columns: repeat(3, 1fr); }
+.two { grid-template-columns: repeat(2, 1fr); max-width: 20rem; margin: 0 auto; }
+.four { grid-template-columns: repeat(4, 1fr); }
+.row svg { width: 100%; max-width: 84px; height: auto; margin: 0 auto; }
+.row span { display: block; font-size: 1.35rem; line-height: 1.9; }
+.step { text-align: center; margin: .6rem 0; font-size: 1.3rem; }
+.step p { margin: 0; }
+.box { background: $soft; border-radius: 12px; padding: 1rem 1.2rem; margin: 1.6rem 0; }
+.box h2, .remember h2 { margin-top: 0; }
+.remember { border: 2px solid $plain; border-radius: 12px; padding: 1rem 1.2rem; margin: 2.2rem 0; }
+.remember ol { margin: 0; padding-inline-start: 1.6rem; }
+.sources { font-size: 1.2rem; border-top: 1px solid $line; margin-top: 2.5rem; padding-top: 1rem; }
+.sources [dir=ltr] { font-size: .95rem; line-height: 1.9; text-align: left; margin: 0 0 .8rem; overflow-wrap: anywhere; }
+.sources [dir=ltr] p { margin: 0; }
+.tree { display: block; width: 100%; max-width: 400px; margin: 0 auto; }
+.tree text { font-size: 17px; text-anchor: middle; direction: rtl; fill: $ink; }
+.slips { display: grid; grid-template-columns: repeat(2, 1fr); gap: .8rem; max-width: 22rem; margin: .4rem auto; text-align: center; }
+.slip { border: 2px solid #55606a; border-radius: 6px; background: #fff; padding: .3rem .5rem .7rem; font-size: 1.3rem; line-height: 1.9; }
+.slip b { display: block; font-size: 1.6rem; }
+.slip.ok { border-color: $plain; } .slip.ok b { color: $plain; }
+.slip.no { border-color: $changed; border-style: dashed; } .slip.no b { color: #b34700; }
+.slips.big .slip b { font-size: 2.5rem; line-height: 1.9; }
+.count { list-style: none; margin: 0 0 1rem; padding: 0; }
+.count li { display: grid; grid-template-columns: 1fr auto; gap: 1rem; border-bottom: 1px solid $line; padding: .1rem 0; }
+.signs { list-style: none; margin: 0; padding: 0; }
+.signs li { display: grid; grid-template-columns: 1.7fr 1fr; gap: 1rem; align-items: center; border-bottom: 1px solid $line; padding: .3rem 0; font-size: 1.35rem; line-height: 1.9; }
+.signs li:last-child { border-bottom: 0; }
+/* Word list: the word comes first and its explanation gets the wide column. */
+.signs li:has(> b:first-child) { grid-template-columns: 1fr 1.7fr; }
+.signs b { color: $head; }
+.signs .head span, .signs .head b { font-size: 1.2rem; font-weight: normal; color: #5d676e; }
+.ill { background: #fff; border: 1px solid $line; border-inline-start: 5px solid $plain; border-radius: 10px; padding: .6rem 1.1rem .2rem; margin: 1.2rem 0; }
+.ill p { margin: 0 0 .6rem; }
+.urgent { background: #fdf1e8; border-inline-start: 5px solid $changed; }
+.urgent ul { margin: 0; padding-inline-start: 1.6rem; }
+.say { border-inline-start-color: #6a3d9a; }
+.say h3 { color: #4b2a70; }
+.box ul, .plainlist ul { margin: 0 0 1rem; padding-inline-start: 1.6rem; }
+.case + .case { border-top: 1px solid #d9e0e6; margin-top: 1.4rem; padding-top: 1rem; }
+
+.draft { font-size: 1.1rem; color: #5d676e; }
+.download { text-align: center; margin: 1.6rem 0; }
+.download .btn { font-size: 1.35rem; line-height: 2; padding: .3rem 1.4rem .6rem; }
+.chapter-list ol { padding-inline-start: 2rem; }
+
+/* sidebar, search, contents and page links */
+.sidebar, #TOC, .page-navigation, .quarto-secondary-nav { font-family: $font-family-sans-serif; }
+.sidebar-navigation .sidebar-title, .sidebar-item, #TOC, .sidebar-footer { font-size: 1.05rem; line-height: 2.2; }
+.sidebar-title { line-height: 2.2; }
+.page-navigation { font-size: 1.15rem; line-height: 2.2; }
+/* arrows point the reading way */
+.page-navigation i.bi { display: inline-block; transform: scaleX(-1); }
+#TOC ul li a, #TOC a.nav-link { line-height: 2.3; padding-top: .1rem; padding-bottom: .1rem; }
+/* download link above the chapter list, so it is seen without scrolling */
+#quarto-sidebar .quarto-sidebar-footer { order: 1; flex: 0 0 auto; margin: 0; padding: .2rem 1rem; }
+#quarto-sidebar .sidebar-menu-container { order: 2; }
+.quarto-secondary-nav .quarto-page-breadcrumbs, .quarto-secondary-nav .breadcrumb,
+.quarto-secondary-nav h1, .quarto-secondary-nav .quarto-secondary-nav-title { line-height: 2.4; font-size: 1rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.quarto-secondary-nav .breadcrumb-item a, .quarto-secondary-nav .chapter-title { display: inline-block; line-height: 2.8; }
+.quarto-secondary-nav .breadcrumb { margin: 0; flex-wrap: nowrap; }
+.quarto-secondary-nav .quarto-page-breadcrumbs { flex: 1 1 0; min-width: 0; padding-inline-end: .5rem; }
+.quarto-secondary-nav a.flex-grow-1 { flex-grow: 0 !important; }
+.quarto-secondary-nav .breadcrumb-item, .quarto-secondary-nav .breadcrumb-item a { min-width: 0; max-width: 100%; }
+.quarto-secondary-nav .chapter-title { display: block; overflow: hidden; text-overflow: ellipsis; }
+
+@media (max-width: 430px) { .four { grid-template-columns: repeat(2, 1fr); } }
+.terms { margin-top: 3rem; border-top: 1px solid $line; font-size: 1.2rem; }
+.terms h2 { font-size: 1.45rem; }

@@ -1,0 +1,46 @@
+project:
+  type: book
+  output-dir: _book
+  pre-render: python scripts/keep-old-pages.py save
+  post-render:
+    - python scripts/keep-old-pages.py restore
+    - python scripts/build-pdf.py
+  resources:
+    - assets/fonts/*.woff2
+    - assets/fonts/OFL*.txt
+
+lang: ur
+dir: rtl
+
+book:
+  title: "رشتہ داروں میں شادی اور بچوں کی صحت"
+  subtitle: "جینیاتی بیماریاں، آسان اردو میں"
+  author: "Sufyan Suleman"
+  search: true
+  sidebar:
+    style: docked
+    footer: "[کتاب ڈاؤن لوڈ کریں (PDF)](/consanguinity-urdu.pdf)"
+  chapters:
+    - index.qmd
+    - chapters/chapter-01.qmd
+    - chapters/chapter-02.qmd
+    - chapters/chapter-03.qmd
+    - chapters/chapter-04.qmd
+    - chapters/chapter-05.qmd
+    - chapters/chapter-06.qmd
+    - chapters/chapter-07.qmd
+    - chapters/chapter-08.qmd
+    - chapters/chapter-09.qmd
+    - chapters/chapter-10.qmd
+    - chapters/chapter-11.qmd
+    - chapters/chapter-12.qmd
+
+number-sections: false
+
+format:
+  html:
+    theme: [default, assets/book.scss]
+    css: assets/fonts.css
+    from: markdown-smart
+    toc: true
+    toc-depth: 2
