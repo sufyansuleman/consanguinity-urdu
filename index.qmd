@@ -18,9 +18,9 @@ pagetitle: "نسل در نسل"
 [کتاب ڈاؤن لوڈ کریں (PDF)](consanguinity-urdu.pdf){.btn .btn-primary}
 :::
 
-## ابواب
-
 ::: {.chapter-list}
+## ابواب {.unnumbered .unlisted}
+
 1. [ایک گھر کی کہانی](chapters/chapter-01.qmd)
 2. [بچہ ماں باپ سے کیا لیتا ہے، خون یا جینز؟](chapters/chapter-02.qmd)
 3. [ماں باپ ٹھیک ہیں، پھر بچہ بیمار کیوں؟](chapters/chapter-03.qmd)

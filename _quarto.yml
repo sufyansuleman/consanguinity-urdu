@@ -22,7 +22,8 @@ book:
     style: docked
     footer: "[کتاب ڈاؤن لوڈ کریں (PDF)](/consanguinity-urdu.pdf)"
   chapters:
-    - index.qmd
+    - href: index.qmd
+      text: "پہلا صفحہ"
     - chapters/chapter-01.qmd
     - chapters/chapter-02.qmd
     - chapters/chapter-03.qmd
@@ -45,3 +46,8 @@ format:
     from: markdown-smart
     toc: true
     toc-depth: 2
+    grid:
+      sidebar-width: 390px
+      body-width: 800px
+      margin-width: 230px
+    include-after-body: assets/visit-count.html

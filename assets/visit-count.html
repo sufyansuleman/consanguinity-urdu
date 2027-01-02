@@ -1,0 +1,26 @@
+<!-- Visits are counted with GoatCounter: no cookies, no names. The front page shows the number of its own visitors,
+     and only when there is one to show. -->
+<script>
+window.goatcounter = { path: function (p) { return p.replace(/index\.html$/, ""); } };
+document.querySelectorAll('a[href$=".pdf"]').forEach(function (a) {
+  a.setAttribute("data-goatcounter-click", "pdf");
+  a.setAttribute("data-goatcounter-title", "PDF");
+});
+(function () {
+  var offset = document.querySelector('meta[name="quarto:offset"]');
+  var main = document.querySelector("main");
+  if (!main || !offset || offset.content !== "./") return;
+  fetch("https://consanguinity-urdu.goatcounter.com/counter/" + encodeURIComponent("/consanguinity-urdu/") + ".json")
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (d) {
+      var n = d ? Number(String(d.count).replace(/[^0-9]/g, "")) : 0;
+      if (!n) return;
+      var p = document.createElement("p");
+      p.className = "visit-count";
+      p.textContent = "وزیٹرز " + n.toLocaleString("en-US");
+      main.appendChild(p);
+    })
+    .catch(function () {});
+})();
+</script>
+<script data-goatcounter="https://consanguinity-urdu.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>

@@ -89,10 +89,13 @@ main:has(> .book-cover) .quarto-title-meta-contents p { font-size: 1.5rem; font-
 .download { text-align: center; margin: 1.6rem 0; }
 .download .btn { font-size: 1.35rem; line-height: 2; padding: .3rem 1.4rem .6rem; }
 .chapter-list ol { padding-inline-start: 2rem; }
+/* On a wide screen the chapters are always in the sidebar. On a phone the sidebar is closed, so the list stays. */
+@media (min-width: 992px) { .chapter-list { display: none; } }
+.visit-count { order: 1; margin: 2rem 0 0; text-align: center; font-size: 1rem; color: #5d676e; }
 
 /* sidebar, search, contents and page links */
 .sidebar, #TOC, .page-navigation, .quarto-secondary-nav { font-family: $font-family-sans-serif; }
-.sidebar-navigation .sidebar-title, .sidebar-item, #TOC, .sidebar-footer { font-size: 1.05rem; line-height: 2.2; }
+.sidebar-navigation .sidebar-title, .sidebar-item, #TOC, .sidebar-footer { font-size: 1rem; line-height: 2.1; }
 .sidebar-title { line-height: 2.2; }
 .page-navigation { font-size: 1.15rem; line-height: 2.2; }
 /* arrows point the reading way */
@@ -101,6 +104,9 @@ main:has(> .book-cover) .quarto-title-meta-contents p { font-size: 1.5rem; font-
 /* download link above the chapter list, so it is seen without scrolling */
 #quarto-sidebar .quarto-sidebar-footer { order: 1; flex: 0 0 auto; margin: 0; padding: .2rem 1rem; }
 #quarto-sidebar .sidebar-menu-container { order: 2; }
+/* no empty indent, so that most chapter titles fit on one line */
+#quarto-sidebar .sidebar-menu-container { padding-inline: 1rem .5rem; }
+#quarto-sidebar .sidebar-menu-container ul { padding-inline: 0; }
 .quarto-secondary-nav .quarto-page-breadcrumbs, .quarto-secondary-nav .breadcrumb,
 .quarto-secondary-nav h1, .quarto-secondary-nav .quarto-secondary-nav-title { line-height: 2.4; font-size: 1rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .quarto-secondary-nav .breadcrumb-item a, .quarto-secondary-nav .chapter-title { display: inline-block; line-height: 2.8; }
