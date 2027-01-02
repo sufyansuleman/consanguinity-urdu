@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-cf38d5b73a649455e6a537723f60c0f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-2e094ca87ac293a726a74e4f6f68bc26.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-d95268f58965e142a7d2a081b2202ce4.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -117,7 +117,8 @@ ul.task-list li input[type="checkbox"] {
     <ul class="list-unstyled mt-1">
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../index.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">ابواب</span></a>
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">پہلا صفحہ</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -371,6 +372,32 @@ ul.task-list li input[type="checkbox"] {
 
 
 </main> <!-- /main -->
+<!-- Visits are counted with GoatCounter: no cookies, no names. The front page shows the number of its own visitors,
+     and only when there is one to show. -->
+<script>
+window.goatcounter = { path: function (p) { return p.replace(/index\.html$/, ""); } };
+document.querySelectorAll('a[href$=".pdf"]').forEach(function (a) {
+  a.setAttribute("data-goatcounter-click", "pdf");
+  a.setAttribute("data-goatcounter-title", "PDF");
+});
+(function () {
+  var offset = document.querySelector('meta[name="quarto:offset"]');
+  var main = document.querySelector("main");
+  if (!main || !offset || offset.content !== "./") return;
+  fetch("https://consanguinity-urdu.goatcounter.com/counter/" + encodeURIComponent("/consanguinity-urdu/") + ".json")
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (d) {
+      var n = d ? Number(String(d.count).replace(/[^0-9]/g, "")) : 0;
+      if (!n) return;
+      var p = document.createElement("p");
+      p.className = "visit-count";
+      p.textContent = "وزیٹرز " + n.toLocaleString("en-US");
+      main.appendChild(p);
+    })
+    .catch(function () {});
+})();
+</script>
+<script data-goatcounter="https://consanguinity-urdu.goatcounter.com/count" async="" src="https://gc.zgo.at/count.js"></script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
